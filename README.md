@@ -94,11 +94,15 @@ Banco de Dados
 
 Demonstrar como a tecnologia pode atuar como ferramenta de apoio na área da saúde, integrando conceitos de IA, engenharia de software e informática médica, com foco em diagnóstico precoce e organização de informações clínicas.
 
-👨‍💻 Autor
+👥 Autores
 
-Murilo Gonçalves de Lima
-Estudante de Técnico em Informática – UNIVAP
-📌 Trabalho de Conclusão de Curso – 2025
+Murilo Gonçalves de Lima — [@SamiLM4](https://github.com/SamiLM4)
+Lucas Marassi Cipriano Pereira — [@lucasmarassi](https://github.com/lucasmarassi)
+
+Estudantes de Técnico em Informática — UNIVAP
+📌 Trabalho de Conclusão de Curso — 2025
+
+O projeto foi desenvolvido em dupla fora do Git e publicado neste repositório após a conclusão.
 
 
 
